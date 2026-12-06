@@ -419,6 +419,32 @@ Mismo contrato de adhesión que los servicios funerarios. Puntos clave para expl
 - *Quita por fallecimiento del titular*: aplica solo a UN servicio funerario del titular; NO condona lotes, gavetas, criptas o nichos restantes: no prometerla en propiedad.
 - Incumplimiento de Gayosso: devuelve lo pagado + 48%. Controversias: PROFECO. Atención a clientes L–V 9:00–17:00.
 
+## Próxima campaña: CIERRE 2026 (borrador vivo, NADA publicado; cambios en Meta solo con confirmación)
+
+Ir agregando aquí todo lo que sirva para la campaña o anuncio que cierra el año. Al publicar, pasar lo usado al Historial.
+
+Ofertas oficiales vigentes al 31-dic-2026 (fan page nacional Gayosso, "¡Aprovecha los precios 2026!"):
+- 2+1 Universal y Premier + certificado vacacional; solo contado y enganche hasta 24 meses (no Esencial).
+- Esencial: mensualidades desde $679 con enganche 30% y saldo a 35 meses (agencias participantes; Monterrey sin confirmar; derivado MTY $10,143 + 35 × $676.20).
+- Preventa Marianas Nogalar sigue en diciembre (2 Esencial + nicho 2 urnas de regalo desde $1,816.24 TDC 48 / $72,016 contado, precios de noviembre).
+- Mensaje central: "precios 2026" → en enero sube el precio; el folio (correo + INE, sin pago) respeta precio y regalo 30 días (folio del 31-dic ≈ hasta 30-ene).
+
+Calendario y presupuesto (base):
+- FRÍA `120257101274550768` activa a $215/día hasta 15-dic 23:59 con "A días de abrir (dic 2026)" `120257905589940768` ($10.24 por conversación 1–5 dic, frecuencia 1.38).
+- Estacionalidad: desde el 15-dic caen las ventas (Navidad). Propuesta: 1–14 dic máxima inversión; 16–31 dic campaña corta de cierre de año con presupuesto menor (~$150/día) y mensaje "precios 2026 / último mes", o extender la FRÍA al 31-dic con creativo nuevo en vez de crear otra campaña (no reinicia aprendizaje del conjunto si solo se cambia el anuncio... confirmar).
+- Público frío rinde ~2.5× más barato que el caliente y no se desgasta en 6+ días; el caliente se desgasta en ~4 días (frecuencia > 2). Si se reactiva la CALIENTE: quitar lookalikes de Advantage+ y dejar solo FB Feed/Historias/Marketplace.
+
+Creativo (ideas, pendiente elegir):
+- Ganadores: "Nicho de regalo Nogalar" (oferta concreta + precio "desde") y "A días de abrir" (novedad de Nogalar + visita). Mantener: precio "desde", regalo tangible, foto real de Nogalar (fachada_noche_sin_texto / fachada_dia_letras, nichos_madera_cristal), CTA WhatsApp.
+- Ángulo de cierre de año: "Cierre el 2026 con su familia protegida · precios 2026 hasta el 31 de diciembre"; regalo de Navidad = 3er servicio o nicho de regalo. Evitar texto con fecha que vence antes del fin del anuncio.
+- No usar imágenes oficiales de Gayosso con 800 GAYOSSO ni imitar sus piezas; diseño propio del asesor.
+
+Pendientes antes de publicar:
+- Confirmar en Cotizador de diciembre: 2+1 en TDC D048/D036 (el anuncio oficial dice solo contado y enganche ≤ 24 m), D024 de la 2+1, Esencial con enganche 30% en MTY.
+- Confirmar si el certificado aplica de contado/enganche (anuncio oficial lo sugiere; regla actual: solo TDC).
+- Precios de enero 2027 (para cuantificar "cuánto sube").
+- Horario de visitas a Nogalar en la 2ª quincena de diciembre y fecha real de apertura.
+
 ## Operación
 
 - Editar un conjunto o campaña activa por MCP lo pausa automáticamente: reactivar campaña y conjunto después de cada edición.
