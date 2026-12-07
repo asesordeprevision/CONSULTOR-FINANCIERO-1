@@ -41,8 +41,8 @@ body=f'''<body><div class="wrap">
 <div class="hero"><div class="a">Gracias por escribir: abrimos en diciembre en San Nicolás</div><div class="b" style="font-size:46px;white-space:nowrap">Elija su nicho · <span>a perpetuidad</span></div><div class="c">2, 4 u 8 urnas en el mausoleo de Nogalar: un lugar propio para reunir a su familia</div></div>
 <div class="photos">
  <div class="p"><img src="fotos_nogalar/nichos_madera_cristal.jpg"><div class="lb">Mausoleo · nichos de madera y cristal</div></div>
- <div class="p"><img src="fotos_nogalar/fachada_noche_sin_texto.jpg"><div class="lb">Nueva Capillas Marianas Nogalar</div></div>
- <div class="p"><img src="fotos_nogalar/olivo_sala.jpg"><div class="lb">Espacios de paz y recogimiento</div></div>
+ <div class="p"><img src="fotos_nogalar/letrero_capillas_marianas_sn.jpg" style="object-position:50% 12%"><div class="lb">Capillas Marianas San Nicolás</div></div>
+ <div class="p"><img src="fotos_nogalar/fachada_plaza_gayosso2.jpg" style="object-position:50% 70%"><div class="lb">Acceso y estacionamiento</div></div>
 </div>
 <div class="grid">{''.join(C)}</div>
 <div class="hl">
