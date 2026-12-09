@@ -1,0 +1,126 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;font-family:"DejaVu Sans",Arial,sans-serif;background:#fff;color:#1d2b22;overflow:hidden}
+.wrap{padding:22px 40px 18px;height:100%;display:flex;flex-direction:column;gap:14px}
+.top{display:flex;align-items:center;justify-content:space-between;border-bottom:5px solid #2e7d32;padding-bottom:6px}
+.top img{height:76px}
+.top .r{text-align:right}.top .k{font-size:20px;letter-spacing:3px;color:#2e7d32;font-weight:bold}.top .d{font-size:17px;color:#555;margin-top:4px}
+.rib{background:repeating-linear-gradient(45deg,#c62828 0 22px,#b71c1c 22px 44px);color:#fff;text-align:center;font-weight:bold;font-size:20px;letter-spacing:1px;padding:10px;border-radius:10px;border:3px solid #e6c66e;white-space:nowrap}
+.rib small{display:block;font-size:15px;color:#ffe9a8;margin-top:2px}
+.hero{text-align:center}
+.hero .a{font-size:27px;color:#1f5f2a;font-weight:bold}
+.hero .b{font-size:62px;font-weight:900;color:#1f5f2a;line-height:1.05}
+.hero .b span{color:#c62828}
+.hero .c{font-size:18px;color:#444;margin-top:3px}
+.main{display:flex;gap:14px}
+.side{width:400px;display:flex;flex-direction:column;gap:10px}
+.box{border-radius:12px;padding:10px 14px}
+.inc{background:#eef6ef;border:2px solid #2e7d32}
+.inc h3{font-size:16.5px;margin-bottom:3px;color:#1f5f2a}
+.inc li{list-style:none;font-size:14px;line-height:1.32;padding-left:20px;position:relative}
+.inc li:before{content:"✔";position:absolute;left:0;color:#2e7d32;font-weight:bold}
+.lista{border:2px solid #c9b37e;border-radius:12px;padding:10px 14px;font-size:15px;color:#777}
+.lista .h{text-align:center;font-size:16px;color:#666;margin-bottom:3px}
+.lista .row{display:flex;justify-content:space-between}
+.lista .tot{display:flex;justify-content:space-between;font-weight:bold;font-size:18px;border-top:1px dashed #c9b37e;margin-top:4px;padding-top:4px}
+.lista .n{text-align:center;font-size:13.5px;margin-top:3px}
+.right{flex:1;display:flex;flex-direction:column;gap:10px}
+.op{border:3px solid #2e7d32;border-radius:14px;overflow:hidden}
+.op .h{background:#2e7d32;color:#fff;font-size:16px;font-weight:bold;padding:6px;text-align:center}
+.op.g{border-color:#c9a24a;box-shadow:0 0 0 3px #e6c66e}.op.g .h{background:#b8892f}
+.badge{background:#c62828;color:#fff;font-size:12px;font-weight:bold;padding:3px 0;text-align:center;letter-spacing:2px}
+.op .b{padding:7px 8px;text-align:center}
+.big{font-size:30px;font-weight:bold;color:#1f5f2a}.big span{font-size:14px}
+.sm{font-size:13.5px;color:#444;margin-top:2px;line-height:1.3}
+.sv{display:inline-block;margin-top:5px;background:#e8f5e9;color:#1b5e20;font-weight:bold;font-size:13.5px;padding:4px 10px;border-radius:20px}
+.row2{display:flex;gap:10px}.row2 .op{flex:1}
+.nicho{background:linear-gradient(135deg,#1f5f2a,#2e7d32);color:#fff;border-radius:14px;padding:11px 16px;border:3px solid #e6c66e}
+.nicho .t{font-size:20px;font-weight:bold}
+.nicho .s{font-size:14.5px;line-height:1.4;margin-top:3px}
+.nicho s{color:#c8e6c9}
+.gift{background:linear-gradient(90deg,#c9a24a,#e6c66e);border-radius:14px;padding:9px 14px;display:flex;align-items:center;gap:12px;color:#3b2a00;border:3px solid #c62828}
+.gift .i{font-size:38px}.gift .t{font-size:16.5px;font-weight:bold}.gift .s{font-size:12.5px;line-height:1.35}
+.trust{display:flex;gap:8px;font-size:13.5px;text-align:center}
+.trust div{flex:1;background:#eef6ef;border-radius:10px;padding:7px 6px;line-height:1.3}
+.vig{background:#c62828;color:#fff;text-align:center;font-size:19px;font-weight:bold;padding:9px;border-radius:12px;line-height:1.35}
+.vig small{display:block;font-size:15px;font-weight:normal;color:#ffe9a8}
+.steps{display:flex;gap:8px;font-size:14px}
+.st{flex:1;background:#eef6ef;border-radius:10px;padding:7px 8px;text-align:center;line-height:1.25}
+.st b.n{display:block;font-size:19px;color:#2e7d32}
+.foot{border-top:3px solid #2e7d32;padding-top:8px;display:flex;justify-content:space-between;align-items:center}
+.foot .n{font-size:23px;font-weight:bold;color:#1f5f2a}.foot .r{font-size:14px;color:#444}
+.foot .w{font-size:22px;white-space:nowrap;font-weight:bold;color:#fff;background:#25a244;padding:8px 18px;border-radius:30px}
+.fine{font-size:11px;color:#777;line-height:1.3}
+
+.photos{display:flex;gap:8px;height:200px;position:relative}
+.photos .p{flex:1;border-radius:12px;overflow:hidden;position:relative}
+.photos img{width:100%;height:100%;object-fit:cover}
+.photos .lb{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:13.5px;font-weight:bold;padding:18px 8px 6px;text-align:center}
+.price{display:flex;gap:10px;align-items:stretch}
+.pl{width:300px;border:2px solid #c9b37e;border-radius:12px;padding:8px 12px;font-size:14px;color:#777}
+.pl .row{font-size:15.5px;display:flex;justify-content:space-between}.pl .tot{display:flex;justify-content:space-between;font-weight:bold;font-size:17px;border-top:1px dashed #c9b37e;margin-top:3px;padding-top:3px}
+.pl .n{text-align:center;font-size:12.5px;margin-top:3px}
+.pm{flex:1;border:3px solid #c9a24a;box-shadow:0 0 0 3px #e6c66e;border-radius:14px;overflow:hidden;text-align:center}
+.pm .h{background:#b8892f;color:#fff;font-weight:bold;font-size:15px;padding:5px;letter-spacing:1px}
+.pm .v{font-size:64px;font-weight:900;color:#1f5f2a;line-height:1.05;margin-top:4px}.pm .v span{font-size:17px}
+.pm .x{font-size:15px;color:#444;margin:2px 6px 5px}
+.opts{display:flex;gap:8px}
+.opts div{flex:1;background:#eef6ef;border:2px solid #2e7d32;border-radius:10px;text-align:center;padding:7px 4px;font-size:14px;line-height:1.3}
+.opts b{display:block;font-size:25px;color:#1f5f2a}
+.two{display:flex;gap:10px}.two .box{flex:1}
+.cita{background:linear-gradient(135deg,#1f5f2a,#2e7d32);border:3px solid #e6c66e;border-radius:14px;color:#fff;padding:10px 16px}
+.cita .t{font-size:22px;font-weight:bold;text-align:center}
+.cita .s{font-size:14.5px;text-align:center;color:#ffe9a8;margin-top:2px}
+.cita .stp{display:flex;gap:8px;margin-top:8px}
+.cita .stp div{flex:1;background:rgba(255,255,255,.12);border-radius:10px;padding:6px 8px;font-size:13.5px;line-height:1.3;text-align:center}
+.cita .stp b.n{display:block;font-size:20px;color:#ffe08a}
+
+.hl{display:flex;gap:10px}
+.hl div{flex:1;background:linear-gradient(135deg,#1f5f2a,#2e7d32);color:#fff;border:3px solid #e6c66e;border-radius:14px;text-align:center;padding:9px 8px;line-height:1.25;font-size:14.5px}
+.hl b{display:block;font-size:22px;color:#ffe08a;letter-spacing:.5px}
+.hl .mp{background:#fff7e0;color:#5a4300;border-color:#c9a24a}.hl .mp b{color:#b8892f}
+.inc1{background:#eef6ef;border:2px solid #2e7d32;border-radius:12px;padding:8px 14px;font-size:15px;line-height:1.45;text-align:center}
+.wrap{gap:11px!important}
+
+.photos{height:150px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.cd{border:3px solid #2e7d32;border-radius:13px;overflow:hidden;background:#fff}
+.cd.g{border-color:#c9a24a;box-shadow:0 0 0 2px #e6c66e}
+.cd .h{background:#2e7d32;color:#fff;font-weight:bold;font-size:16.5px;padding:5px 10px;display:flex;justify-content:space-between;align-items:center}
+.cd.g .h{background:#b8892f}
+.cd .h small{font-size:12.5px;font-weight:normal;color:#e8f5e9}
+.cd .bd{display:flex;padding:6px 10px;gap:8px;align-items:center}
+.cd .l{flex:1.1;text-align:center;border-right:1px dashed #9cc59f;padding-right:6px}
+.cd .l .ls{font-size:13px;color:#888}
+.cd .l .v{font-size:31px;font-weight:900;color:#1f5f2a;line-height:1.05}.cd .l .v span{font-size:13px}
+.cd .l .p{font-size:12.5px;color:#444}
+.cd.full .r{flex:1.6}
+.cd .r{flex:1;font-size:13px;line-height:1.4;color:#333}
+.cd .r b{color:#1f5f2a}
+.cd.full{grid-column:1/3}
+.cd .tag{background:#c62828;color:#fff;font-size:11px;padding:2px 7px;border-radius:10px;margin-left:6px;letter-spacing:1px}
+.cd .l .v{font-size:34px}.cd .h{font-size:16.5px}.cd.full .r{columns:2;column-gap:14px}.cd .inc{font-size:12.5px;color:#555;padding:0 10px 6px;font-style:italic}.up{display:flex;gap:8px;margin-top:9px}.up div{flex:1;background:#fff8e1;border:2px dashed #c9a24a;border-radius:11px;padding:6px 10px;font-size:13.5px;color:#5b4310;text-align:center}.up b{color:#1f5f2a}
+</style></head><body><div class="wrap">
+<div class="top"><img src="logo.jpg"><div class="r"><div class="k">NUEVA CAPILLAS MARIANAS NOGALAR</div><div class="d">Previsión Familiar · Diciembre 2026</div></div></div>
+<div class="rib">★ PRECIOS 2026 · PREVENTA DE DICIEMBRE ★<small>Contrate 2 servicios y el 3º es de regalo · certificados vacacionales limitados</small></div>
+<div class="hero"><div class="a">Proteja a su familia antes de que suban los precios</div><div class="b" style="font-size:46px;white-space:nowrap">3 categorías · <span>2 + 1 de regalo</span></div><div class="c">Para 1, 2 o 3 personas · contado, 3 pagos, crédito o débito</div></div>
+<div class="grid"><div class="cd full"><div class="h"><span>🕊️ ESENCIAL PRO · 2 servicios<span class="tag">ACCESIBLE</span></span><small>827291 ×2</small></div><div class="bd">
+<div class="l"><div class="ls">Lista <s>$96,600</s> · <s>$2,685.48</s>/mes</div><div class="v">$1,559.20<span>/mes</span></div><div class="p">48 meses T. crédito · < $26 diarios c/u</div></div>
+<div class="r">💵 Contado <b>$61,824</b> · ahorra 36%<br>📆 3 pagos de <b>$20,605.94</b><br>💳 36 meses <b>$1,976.51</b><br>🏦 Débito 35 m <b>$1,596.22</b>*<br>👤 1 servicio: <b>$1,111.79</b> × 36<br>💵 1 servicio contado <b>$32,844</b></div></div><div class="inc">Sala Estándar 20 personas · ataúd metálico · urna de madera · ¿con nicho de regalo? desde $1,816.24/mes</div></div><div class="cd full"><div class="h"><span>🎁 UNIVERSAL PRO · 2 + 1<span class="tag">EL MÁS ELEGIDO</span></span><small>827292 ×3</small></div><div class="bd">
+<div class="l"><div class="ls">Lista <s>$186,900</s> · <s>$5,195.82</s>/mes</div><div class="v">$2,514.06<span>/mes</span></div><div class="p">48 meses T. crédito · < $28 diarios c/u</div></div>
+<div class="r">💵 Contado <b>$99,685</b> · ahorra 47%<br>📆 3 pagos de <b>$33,225.01</b><br>💳 36 meses <b>$3,186.93</b><br>2 a lista <s>$124,600</s>: <b>¡el 3º de regalo!</b><br>👤 1 servicio: <b>$1,434.05</b> × 36<br>💵 1 servicio contado <b>$39,872</b></div></div><div class="inc">Sala Estándar 40 personas · ataúd de metal o madera · urna de madera</div></div><div class="cd full g"><div class="h"><span>⭐ PREMIER PRO · 2 + 1<span class="tag">LA MÁS COMPLETA</span></span><small>827294 ×3</small></div><div class="bd">
+<div class="l"><div class="ls">Lista <s>$246,900</s> · <s>$6,863.82</s>/mes</div><div class="v">$3,321.14<span>/mes</span></div><div class="p">48 meses T. crédito · < $37 diarios c/u</div></div>
+<div class="r">💵 Contado <b>$131,687</b> · ahorra 47%<br>💳 36 meses <b>$4,210.02</b><br>2 a lista <s>$164,600</s>: <b>¡el 3º de regalo!</b><br>👤 1 servicio: <b>$1,494.44</b> × 48<br>💵 1 servicio contado <b>$52,672</b><br>🏦 1 servicio débito 36 <b>$1,997.37</b></div></div><div class="inc">Sala Premier 60 personas · ataúd y urna de lujo · copia del acta · Multiplaza</div></div></div>
+<div class="up"><div>2 Esencial → 3 Universal: <b>+$955/mes</b><br>un servicio más y mejor categoría</div><div>Universal → Premier 2 + 1: <b>+$807/mes</b><br>Sala Premier, lujo, acta y Multiplaza</div><div>¿Lo quiere de contado pero en enero?<br><b>Contado diferido 55 días</b></div></div>
+<div class="hl">
+ <div>🔄 <b>AMBIVALENTE</b>al momento elige<br>inhumación o cremación</div>
+ <div>🤝 <b>100% TRANSFERIBLE</b>el 3º servicio puede ser<br>para otro familiar, sin costo</div>
+ <div class="mp">🔒 <b>PRECIO CONGELADO</b>sin intereses pagando a tiempo<br>· 5 días hábiles para cancelar</div>
+</div>
+<div class="gift"><div class="i">🏖️</div><div><div class="t">🎁 + Certificado vacacional Royal Holiday · 4 días / 3 noches</div><div class="s">Todo incluido · 2 adultos + 2 menores · tarifa regular $24,995 · reservación desde $3,999 · con tarjeta de crédito · <b style="color:#8a1c1c">LIMITADOS</b></div></div></div>
+<div class="cita"><div class="t">📅 Aparte su folio hoy: se le respeta el precio 30 días</div><div class="s">Av. Nogalar Sur 420 A, San Nicolás, junto a AutoZone · acceso solo con folio y en el horario de su cita</div>
+ <div class="stp"><div><b class="n">1</b>Aparte su folio con INE y correo · <b>sin pago ni compromiso</b></div><div><b class="n">2</b>Visite Nogalar con su folio en el horario de su cita</div><div><b class="n">3</b>Firme desde su celular · se carga solo la 1ª mensualidad</div></div></div>
+<div class="foot"><div><div class="n">Abraham Cutipa</div><div class="r">Asesor Certificado de Previsión Familiar · Grupo Gayosso · Monterrey</div></div><div class="w">WhatsApp 81 1627 6206</div></div>
+<div class="fine">Precios del Cotizador Gayosso (Capillas Marianas Nogalar), preventa de diciembre sujeta a cambio y disponibilidad. Incluye por servicio: sala de velación 24 h (Esencial 20, Universal 40, Premier 60 personas), ataúd, urna, embalsamado, arreglo estético, cafetería y traslados locales. Multiplaza solo en Premier Pro (agencias de su categoría o inferior). Certificado con tarjeta de crédito, sujeto a términos de Royal Holiday. *Débito 35 meses con enganche de 15% ($9,853.20). Contado diferido: 1ª mensualidad y 55 días para liquidar a precio de contado. No incluye trámites, derechos ni servicios religiosos.</div>
+</div></body></html>
