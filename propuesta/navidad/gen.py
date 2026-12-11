@@ -78,7 +78,7 @@ C=f'''<div class="bg" style="background:radial-gradient(ellipse at 50% 20%,#1f5a
 <div class="box" style="top:680px"><div class="strip" style="height:230px"><div style="background-image:url(../fotos_nogalar/fachada_noche_sin_texto_vertical.jpg)"><span>Nueva Nogalar</span></div><div style="background-image:url(../fotos_nogalar/sala_catafalco_frente.jpg)"><span>Salas de velación</span></div><div style="background-image:url(../fotos_nogalar/olivo_sala.jpg)"><span>Espacios para su familia</span></div></div>
 <div class="chips" style="justify-content:center;margin-top:20px"><div>Precio congelado</div><div>Inhumación o cremación</div><div class="r">⏰ Hasta el 25 de diciembre</div></div>
 <div class="sub" style="text-align:center;font-size:26px;margin-top:22px">🎄 Aparte hoy su folio: solo correo e INE, <b>sin pago ni compromiso</b></div></div>'''
-fA='Desde $2,514.06 al mes = 3 servicios Universal Pro (2 + 1), 48 meses con tarjeta de crédito; precio de lista $186,900.'
+fA='Desde $2,514.06 al mes por 3 servicios Universal Pro (2 + 1), 48 meses con tarjeta de crédito.'
 fB='Precios de contado por 3 servicios (2 + 1). Listas: Universal $186,900 · Premier $246,900.'
 fC='Contado por 3 servicios Universal Pro (2 + 1); lista $186,900.'
 for n,b,f in [('navidad_A_nogalar_regalo',A,fA),('navidad_B_elija',B,fB),('navidad_C_3por2',C,fC)]:
