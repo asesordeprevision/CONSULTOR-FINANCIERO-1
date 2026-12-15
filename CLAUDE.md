@@ -353,6 +353,40 @@ Usar en presentaciones solo lo que está aquí (fuente: contrato de adhesión, p
 - Pago domiciliado a tarjeta de crédito o pagaré como garantía de mensualidades.
 - No guardar en este repo (es público) nombres, firmas ni datos de clientes que aparezcan en contratos.
 
+## Créditos pensionados/jubilados — reglas de producto y atención a leads
+
+- **IMSS Ley 73 vs ISSSTE son productos distintos.** IMSS Ley 73: crédito vía descuento de nómina/pensión, sin consulta de buró, monto según capacidad legal (hasta 30% de la pensión). ISSSTE: crédito domiciliado, SÍ lleva revisión de buró; requiere estar al corriente en buró y tener capacidad de pago suficiente.
+- **Cuando un pensionado/jubilado de IMSS Ley 73 ya no tiene capacidad disponible vía descuento de nómina** (por ya tener uno o más créditos descontados que agotan el 30% legal), ofrecer como alternativa **crédito domiciliado** o **crédito personal** — ambos condicionados a que el buró de crédito esté bien.
+- Validación de capacidad de pago (para cualquier lead de IMSS Ley 73, venga de anuncio o referido): dos caminos — (1) accesos al portal del SIPRE (el asesor ayuda a restablecer contraseña si hace falta), o (2) sin accesos, con INE + número de seguro social.
+- Nunca pedir datos de tarjeta por estos medios.
+
+### Plantilla de apertura (SIGMACAP) — leads de IMSS Ley 73
+
+Formato WhatsApp (negritas con un asterisco) — para Messenger, el mismo texto SIN asteriscos (Messenger no renderiza markdown, se verían literales):
+
+```
+Buenos días,
+
+Mi nombre es *Abraham Cutipa*, asesor financiero de *SIGMACAP*. Recibí su *solicitud de crédito para pensionados Ley 73 del IMSS* desde nuestro anuncio en Facebook. *Gracias por su confianza.*
+
+Según su formulario, busca un *crédito vía descuento de su pensión*. Para continuar, el siguiente paso es validar su *capacidad de pago*, y para eso tenemos dos caminos:
+
+1. Con sus *accesos al portal del SIPRE*. Si no los recuerda, *yo mismo le ayudo* a *restablecer su contraseña* desde su correo registrado.
+2. Sin accesos al portal, con su *INE* y su *número de seguro social*.
+
+¿Con cuál de las dos opciones prefiere que empecemos?
+
+Y para darle el mejor seguimiento: ¿le acomoda más que *le marque* o que *continuemos por este medio*?
+
+Quedo atento,
+
+_Sujeto a requisitos, validación y capacidad de pago._
+```
+
+Variante para **referidos** (no leads de anuncio): reemplazar el segundo párrafo de apertura por "Me comentaron que le podría interesar información sobre un crédito para pensionados Ley 73 del IMSS. Mucho gusto en saludarle, y gracias por la confianza de contactarme." — el resto del flujo (SIPRE/INE+NSS, pregunta de seguimiento, disclaimer) se mantiene igual.
+
+Si el lead ya trae nombre (formulario nativo de Meta), personalizar el saludo ("Buenos días, estimado(a) *[Nombre]*") y, si el lead indica que ya tiene uno o más préstamos descontados, avisar desde la apertura que el monto final depende de la capacidad legal restante (no prometer el monto completo).
+
 ## Operación
 
 - Editar un conjunto o campaña activa por MCP lo pausa automáticamente: reactivar campaña y conjunto después de cada edición.
