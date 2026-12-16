@@ -61,12 +61,13 @@ Puede adelantar su 2ª y 3ª exhibición cuando quiera, sin penalización.
 
 🏛️ *EN PERSONA*
 Le recibo en el horario que acordemos. Traiga:
-▪️ Su INE y un comprobante de domicilio reciente
+▪️ Su INE (si su domicilio actual es distinto al de la INE, también un comprobante de domicilio reciente)
 ▪️ Su tarjeta para el pago (el efectivo tiene límite por ley)
 
 *En cualquiera de las dos, tenga a la mano:*
 👤 Nombres de quienes usarán los 3 servicios (los puede cambiar después sin costo)
 📜 Hasta 2 beneficiarios y 1 titular sustituto mayor de edad, para su *Anexo de Beneficiarios*
+🧾 *¿Va a facturar?* Tenga a la mano su *Constancia de Situación Fiscal*: sus datos se capturan al inicio del proceso. La factura sale solo a nombre del titular, y en diciembre las correcciones se aceptan solo hasta el 31.
 
 Después de firmar, Gayosso valida su contrato y le asigna su número definitivo; le acompaño en cada paso.
 
@@ -81,4 +82,3 @@ El cliente ya decidió el producto; lo que tiene abierto es *cómo* paga y si co
 ## Por confirmar antes de enviar
 - Certificado vacacional con contado o P003: no está confirmado y no se incluyó.
 - Fechas exactas de la 2ª y 3ª exhibición (se dan como "vienen en su contrato").
-- Si el comprobante de domicilio es obligatorio en la firma a distancia.
