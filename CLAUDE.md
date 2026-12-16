@@ -445,6 +445,22 @@ Pendientes antes de publicar:
 - Precios de enero 2027 (para cuantificar "cuánto sube").
 - Horario de visitas a Nogalar en la 2ª quincena de diciembre y fecha real de apertura.
 
+## Asesoría nivel CEO (regla del usuario 2026-12-16, aplica a TODA propuesta desde hoy)
+
+- Cada propuesta y cada primera respuesta a leads lleva, además de cifras, una capa de pensamiento.
+- El mensaje al cliente abre con UNA pregunta abierta de reflexión (escenario, no precio).
+- Al usuario se le entrega aparte una "Lectura CEO" de 2–3 líneas: qué decisión real toma ese cliente, qué riesgo hay de perderlo y qué pregunta abierta usar en la llamada o cita.
+- Tres marcos:
+  - *Arquitecto del Día D* (operativo): quién recibe la llamada, quién paga ese día, quién decide entre cremación e inhumación.
+  - *Estratega patrimonial*: precio congelado, sin intereses, nicho a perpetuidad, quita del titular, comparado contra el costo de no decidir.
+  - *Guardián del legado*: conflicto familiar, conversación pendiente con los hijos, lugar de reunión.
+- Orden por defecto: Día D para abrir, Legado para profundizar, Patrimonio para cerrar.
+- Una pregunta abierta por mensaje.
+- Nunca culpa, miedo ni urgencia médica: la urgencia es solo de calendario.
+- Nunca "seguro".
+- Indicador clave: costo por CONTRATO (noviembre ≈ $1,131 de pauta por contrato) y el % de conversaciones que contestan la primera pregunta abierta.
+- Banco de preguntas y guía: propuesta/asesoria_ceo.md.
+
 ## Operación
 
 - Editar un conjunto o campaña activa por MCP lo pausa automáticamente: reactivar campaña y conjunto después de cada edición.
