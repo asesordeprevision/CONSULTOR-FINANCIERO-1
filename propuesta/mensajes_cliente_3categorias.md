@@ -199,24 +199,27 @@ Puede adelantar pagos cuando quiera, sin penalización.
 ## Mensaje 4 · Lo que dice su contrato (Patrimonio)
 
 ```
-Para que decida con toda claridad, esto es lo que su contrato le garantiza por escrito (Contrato de servicios funerarios a futuro, registrado ante PROFECO):
+Para que decida con toda claridad, esto es lo que su contrato le garantiza por escrito. Es un *contrato de adhesión registrado ante PROFECO (No. 3692-2022)*: cualquier texto distinto al registrado se tiene por no puesto y no puede perjudicarle.
 
 🔒 *Precio congelado:* el monto no puede cambiar sin su consentimiento por escrito
-✅ *Sin intereses* pagando a tiempo
-✅ *Pagos anticipados* sin penalización
+✅ *Sin intereses:* el total ya incluye todo; no hay gasto ni cargo extra si paga a tiempo
+✅ *Pagos anticipados* o liquidar antes, sin penalización
 ✅ *5 días hábiles* después de firmar para cancelar con devolución íntegra
 🛡️ *Protección del titular:* si el titular falta antes de terminar de pagar, Gayosso condona su propio servicio y un espacio de descanso de lo contratado (va al corriente, lleva al menos 25% pagado y 90 días desde la firma, y tenía de 18 a 60 años al firmar)
-👥 *Usted decide quién lo usa:* designa usuarios, beneficiarios y titular sustituto, y puede cambiarlos
-📝 Cada contrato incluye su *Anexo de Beneficiarios*: usted deja por escrito quién respalda su plan y puede actualizarlo cuando lo necesite (en oficina o en el portal Soy Cliente)
-🔁 *Cesión:* puede ceder el contrato a otra persona pagando el 10%
-🏢 Si la agencia no tiene disponibilidad ese día, el servicio se da en otra de igual o mejor categoría, sin costo
+🏢 Si ese día la agencia no tiene sala, el servicio se da en la agencia Gayosso más cercana de *igual o mejor categoría*, sin costo
+⚖️ Si Gayosso no cumpliera, le devuelve lo pagado *más 48%*
+🚫 Gayosso no puede cobrarle nada que usted no haya autorizado ni agregar servicios que no pidió
 
-*Lo que NO incluye* (se contrata aparte el día del servicio, con el consejero familiar): flores, oficios religiosos, música, esquela, derechos y trámites ante el gobierno (permisos, registro civil, acta de defunción), embalsamamiento clínico, traslados foráneos y destapes de nicho.
+*Lo que NO incluye* (se paga aparte, el día que se necesite): derechos y permisos ante el gobierno (inhumación, cremación, traslado), gestión del acta de defunción, apertura y cierre de nicho o fosa, grabado de lápida, cuota anual de mantenimiento si lleva nicho o propiedad, flores, oficios religiosos y traslados a otro estado.
 
 Gayosso le da asesoría en esos trámites; la gestión y el pago corren por cuenta de la familia. Se lo digo desde hoy para que no haya sorpresas.
 
 *¿Hay alguien en su familia con quien le gustaría revisar estos puntos antes de decidir?*
 ```
+
+---
+
+Para el cliente que pregunta más (quién decide, cuándo se usa, nicho o propiedad), seguir con 4B, 4C y 4D de `contrato_lo_que_debe_saber_cliente.md` antes del Mensaje 5.
 
 ---
 
