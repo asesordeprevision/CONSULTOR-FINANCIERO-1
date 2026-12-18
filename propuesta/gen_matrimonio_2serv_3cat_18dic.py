@@ -9,6 +9,7 @@ R=[('Previsión Familiar · Miércoles 16 de diciembre','Previsión Familiar · 
   'En Universal y Premier paga menos que 2 a lista y se lleva 3: el 3º queda para papá, mamá o un hijo'),
  ('Con tarjeta de crédito: Certificado Vacacional Royal Holiday (reservación desde $3,999)',
   '✈️ Con T. de crédito: Certificado Vacacional Royal Holiday · <b>certificados limitados</b> (reservación desde $3,999) · 📝 Anexo de beneficiarios en cada contrato'),
+  ('Multiplaza:</b> agencias de su categoría o inferior','Multiplaza:</b> 22 de las 24 agencias del país'),
 ]
 for a,b in R:
     assert a in s,a
