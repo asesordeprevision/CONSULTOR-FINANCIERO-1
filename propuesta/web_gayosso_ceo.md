@@ -94,8 +94,8 @@ Gayosso le da la asesoría completa y el consejero familiar le guía paso a paso
 
 ## 6. Lo que NO se repite tal cual (diferencias con nuestras reglas)
 
-- La FAQ dice "145 años" y "más de 140 años": usar SIEMPRE **150 años** (la propia web lo usa en "150 años de trayectoria").
-- La FAQ menciona "Talonario" como forma de pago: ya NO existe (regla vigente). No ofrecerlo.
+- La FAQ dice "145 años" y "más de 140 años": usar SIEMPRE **150 años** (Gayosso cumple 150 años, 1875–2025; la propia web lo usa en "150 años de trayectoria" y es el sello "150 años GG" de las propuestas).
+- La FAQ menciona "Talonario" como forma de pago: en Nuevo León el talonario se RETIRÓ en 2025 (la web es nacional y aún lo lista). No ofrecerlo; si el cliente lo pide, ofrecer domiciliación a débito o crédito, 3 exhibiciones o contado diferido.
 - "Algunos planes incluyen trámites": NO aplica a Esencial/Universal/Premier Pro. No decir que incluyen trámites.
 - "Mejorar la categoría pagando la diferencia" es la frase oficial; el procedimiento y costo exacto para contratos antiguos sigue por confirmar en oficina. Decirlo como posibilidad, sin prometer cifra.
 - Los números 800 y el WhatsApp corporativo de la web no van en imágenes de propuesta.
