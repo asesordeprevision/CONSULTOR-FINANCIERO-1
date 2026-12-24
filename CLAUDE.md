@@ -1000,7 +1000,7 @@ Sistema de trabajo y "Mi Fórmula Personal de Éxito" (llenar el 1° de cada mes
 - 2026-12-24: FOTOS NUEVAS de Marianas Nogalar (usuario), en propuesta/fotos_nogalar/ (redimensionadas a 1600 px):
   - capilla_bancas_cruz_panel.jpg: capilla completa desde el fondo, con bancas de madera clara, cruz dorada, panel dorado abstracto, catafalco de mármol, 4 candeleros y ventanal. Es la mejor vista general de la capilla. Plafón con instalaciones a la vista.
   - capilla_altar_catafalco_frente.jpg: el altar de frente, con mesa de piedra, sede, cruz, panel dorado y catafalco con candeleros. Es la mejor foto de detalle del espacio espiritual.
-  - asesor_abraham_capilla.jpg: selfie del asesor en la capilla, con camisa azul y lanyard Gayosso. Se recortó abajo para dejar fuera el gafete. Sirve para piezas de confianza ("su asesor en Nogalar"). El repo es público; si el usuario prefiere no exponerla, borrarla.
+  - asesor_abraham_capilla.jpg: selfie del asesor en la capilla, con camisa azul y lanyard Gayosso. Se recortó abajo para dejar fuera el gafete. Sirve para piezas de confianza ("su asesor en Nogalar"). El repo es público y el usuario AUTORIZÓ dejarla (24-dic).
   - recepcion_mostrador_logo_g.jpg: recepción con mostrador iluminado, logo G de madera, planta y pantalla apagada.
   - logo_g_madera_iluminado.jpg: logo G de madera con luz de fondo sobre travertino. Sirve como detalle de marca y fondo de estados.
   - lobby_acceso_amplio.jpg: lobby amplio de travertino con mostrador, columnas, plafón iluminado y acceso de cristal.
