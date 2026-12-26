@@ -1013,3 +1013,20 @@ Sistema de trabajo y "Mi Fórmula Personal de Éxito" (llenar el 1° de cada mes
 - 2026-12-26: GUÍA DE INTEGRACIÓN DE OTRAS IA (pedido del usuario): propuesta/guia_integracion_ia.md. Claude Code + este repo son el centro y CLAUDE.md la única fuente de verdad; las otras IA solo producen materia prima. Imagen de ambiente: Gemini/ChatGPT. Reels: CapCut/Veo. Estudio de manuales: NotebookLM. Análisis de recorridos grabados: Gemini. Publicaciones orgánicas: Metricool, ya conectado. NO usar bots que respondan solos a clientes ni clonación de voz. Material entrante en entradas_ia/<herramienta>/; el usuario escribe "Integra esto: …" y Claude verifica cifras y reglas antes de usarlo. Nunca subir datos de clientes a otras IA. Recomendado hacer PRIVADO el repositorio.
 - 2026-12-26: MEMORIA DE CHATGPT IMPORTADA y filtrada en propuesta/memoria_chatgpt_importada.md (consultar cuando haga falta; todo "de ChatGPT, por confirmar"). Choques resueltos a favor de CLAUDE.md: Universal "$86,405" = lámina vieja / lista del nicho 827306; Premier "$82,260 / 36 × $1,893.50" = versión vieja (usar $82,300.01 / $1,894.41); $114,280 = lámina vieja; Gayosso MED NO es "concepto de protección familiar". Útil y nuevo: decir "servicio de previsión", no "plan funerario"; zonas seguras de historias 1080×1920 (270 px arriba, 340 px abajo); fotos de ambiente con rostros no identificables y sin texto; marco "oferta irresistible" (5 elementos, 5 perspectivas); promociones históricas marzo 2026 (Esencial enganche 20% desde $805) y mayo 2026 Día de las Madres (4x2, 3x2, 4x3, solo Universal y Premier, sin D035/DD35/DD20), como referencia para 2027; puntos de prospección Soriana Universidad/Fresnos/Lincoln/Las Quintas e IMSS Clínica 33.
 - 2026-12-26: DATO DEL USUARIO: hoy la prospección es SOLO con META ADS (anuncios a WhatsApp/Messenger). Las publicaciones en grupos de Facebook y el campo en Soriana o el IMSS eran la forma anterior de trabajar: no proponerlos como canal actual. El contenido orgánico de la fan page queda como apoyo de marca, no como fuente de prospectos.
+- 2026-12-26: SISTEMA CEO BASADO EN LIBROS importado de ChatGPT y filtrado en propuesta/sistema_ceo_libros_importado.md. Incluye 20 libros (Munroe, Hill, Proctor, Gray, Tracy, Carnegie, Voss, Klarić, Sheehan, Belfort, Alex Dey, Bettger, Heller, Les Dane, Cardone, Bill Cates, entre otros), cada uno ligado al paso del guion de 11 pasos que respalda. Las ideas son adaptaciones: no citarlas como textuales. Lo que se integra:
+  - Escucha y pausa.
+  - CVB (característica → ventaja → beneficio).
+  - 4 preguntas calibradas para objeciones. "¿Le preocupa más el monto total o la mensualidad?" decide entre 48 m o enganche y contado o 3 exhibiciones.
+  - Los 5 resultados de la oferta como checklist de anuncios.
+  - Fórmulas de tasa por etapa y costo por contrato.
+
+  Lo que NO se integra:
+  - Tuteo: se trata de usted.
+  - Bienvenida genérica: se queda la de Día D con 4 opciones.
+  - La prohibición de cierres por alternativa: se mantienen porque las 2 opciones son reales.
+  - Orden Premier → Universal → Esencial.
+  - Prospección en frío y calendario de campo.
+  - CRM de 11 etapas: se quedan las 5 etiquetas.
+  - WABA con token y webhooks: no antes de 2027.
+
+  Abiertos: tablero CEO en hoja de cálculo y calendario del modelo 100% digital. Por leer antes de atribuirles algo: *Vendiendo exitosamente*, *Vender sin vender* y *Neuroventas en previsión funeraria*.
