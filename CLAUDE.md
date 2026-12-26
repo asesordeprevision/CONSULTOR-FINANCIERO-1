@@ -1030,3 +1030,10 @@ Sistema de trabajo y "Mi Fórmula Personal de Éxito" (llenar el 1° de cada mes
   - WABA con token y webhooks: no antes de 2027.
 
   Abiertos: tablero CEO en hoja de cálculo y calendario del modelo 100% digital. Por leer antes de atribuirles algo: *Vendiendo exitosamente*, *Vender sin vender* y *Neuroventas en previsión funeraria*.
+- 2026-12-26: TABLERO CEO (MUESTRA) en propuesta/tablero/tablero_ceo_prevision.xlsx (generador gen_tablero.py). Pestañas:
+  - Tablero: se calcula solo y muestra el embudo acumulado con mínimos (Contestó 50%, Calificado 60%, Folio 25%, Cita 50%, Firmó 50%), el costo por conversación, folio, cita y contrato, el costo por contrato de cada anuncio (A, B, A2, B2), qué producto y qué forma de pago cierran, y los seguimientos de hoy.
+  - Prospectos: tiene listas desplegables; el color amarillo marca seguimiento vencido, verde firmado y gris no interesado.
+  - Inversión: cifras REALES del anuncio A del 14 al 22 de diciembre; del 23 en adelante el usuario llena A2/B2.
+  - Listas.
+
+  Los 12 prospectos son "EJEMPLO" ficticios; se borran al empezar. No guardar en el repo la versión con datos reales: es público y la hoja lleva nombres. El usuario la prueba del 26 al 31 de diciembre, con poca demanda por las fechas.
