@@ -58,7 +58,10 @@ Origen: el usuario exportó desde ChatGPT su contexto de trabajo en Grupo Gayoss
   - desorden contra tranquilidad;
   - carpeta verde con documentos.
 
-## 5. Operación y prospección (por confirmar con el usuario)
+## 5. Operación y prospección (HISTÓRICO)
+
+**Actualización del usuario (2026-12-26):** la prospección de hoy es SOLO con Meta Ads (anuncios a WhatsApp/Messenger). Las publicaciones en grupos de Facebook y el trabajo de campo en Soriana o el IMSS eran la forma anterior de trabajar. No se proponen como canal actual salvo que el usuario lo pida.
+
 
 - Puntos de prospección de campo registrados: Soriana Universidad, Soriana Fresnos, Soriana Lincoln, Soriana Las Quintas e IMSS Clínica 33. El IMSS combina con la oportunidad cruzada de pensionados y jubilados.
 - Horario de trabajo registrado: L–V 9:00–19:00 con comida de 13:00 a 15:00; sábados 9:00–14:00. Es el horario del asesor, **no** el de visitas a Nogalar (ese sigue siendo L–V 9–16 y sáb 9–13, con folio y cita).
