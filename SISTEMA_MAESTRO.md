@@ -83,6 +83,7 @@ La regla es la misma en todo el proceso: **una pregunta abierta por mensaje**. L
 | Pregunta por beneficiarios | `anexo_beneficiarios_respuestas.md` |
 | Recorrido en Nogalar o Marianas | `guion_ceo_whatsapp_recorrido.md`, `practica_diaria_ceo.md` §3, `guia_cliente/` |
 | Objeción | `guion_venta_prevision.md` §8 + preguntas calibradas en `sistema_ceo_libros_importado.md` §2 |
+| Aplicar a Brian Tracy (pirámide, beneficio clave, 6 pasos de objeción, cierres, sapo) | `propuesta/libros/brian_tracy_aplicado.md` |
 | Firma y bienvenida | `firma_premier2mas1_resumen_contrato.md` (modelo) + `kit_cliente/` |
 | Dato oficial de confianza | `web_gayosso_ceo.md` |
 | Otras IA (imágenes, reels, estudio) | `guia_integracion_ia.md` |
