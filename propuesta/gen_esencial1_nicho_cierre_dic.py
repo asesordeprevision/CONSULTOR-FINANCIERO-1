@@ -11,6 +11,7 @@ R=[('Previsión Familiar · Sábado 12 de diciembre de 2026','Previsión Familia
  ('<b class="n">1</b>Folio con INE y correo · <b>sin pago ni compromiso</b>','<b class="n">1</b>Correo para su cita, luego INE · <b>sin pago ni compromiso</b>'),
  ('Le respeta precio de preventa <b>30 días</b>','Le respeta la propuesta <b>hasta el 31 de diciembre</b>'),
  ('WhatsApp 81 1627 6206','WhatsApp 81 8113 0365'),
+ ('Firma desde su celular · solo se carga el primer pago','Firma presencial en Nogalar o en línea desde su celular · solo se carga el primer pago'),
  ('Uso del paquete: 50% / 75% / 100% pagado.','Uso del paquete: 50% / 75% / 100% pagado. Cada contrato incluye su Anexo de Beneficiarios.')]
 for a,b in R:
     assert a in s,a; s=s.replace(a,b)
