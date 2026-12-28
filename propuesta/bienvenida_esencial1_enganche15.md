@@ -1,6 +1,6 @@
-# Bienvenida · 1 Esencial Pro con enganche 15% (12 meses, D012)
+# Bienvenida · 1 Esencial Pro con enganche 15% + 35 mensualidades
 
-Cifras confirmadas (Nogalar 827291, Cotizador 23-nov; reconfirmadas en diciembre): lista $48,300 → precio $34,896.75 = enganche 15% $5,234.51 + 11 × $2,697.52 (ahorro $13,403, 27.7%). Sin datos de la clienta. Si el contrato es a 35 meses u otro plazo, cambiar montos y pagos de uso con lo que diga el contrato.
+CORREGIDO 28-dic: el contrato es enganche 15% + 35 mensualidades (no D012). Montos de enganche y mensualidad SIN captura: el texto no los menciona hasta que el usuario los comparta. Lista $48,300. Sin datos de la clienta.
 
 ## Mensaje 1 · Bienvenida y qué contrató
 ```
@@ -10,9 +10,8 @@ Gracias por su confianza. Desde hoy su servicio funerario queda resuelto, con pr
 
 *SU PLAN: PREVISIÓN GAYOSSO ESENCIAL PRO · 1 servicio*
 Precio de lista: ~$48,300~
-*Su precio: $34,896.75*
-✅ *Ahorro de $13,403 (27.7%)*
-💳 Enganche de *$5,234.51* + *11 mensualidades de $2,697.52*
+*Con precio de preventa 2026, congelado*
+💳 *Enganche del 15%* + *35 mensualidades fijas*, sin intereses
 
 *Su servicio incluye:*
 ▪️ Sala de velación Estándar 24 h para 20 personas (sin imágenes religiosas, respeta toda creencia)
@@ -36,9 +35,9 @@ En los siguientes mensajes le dejo lo que dice su contrato y qué hacer si algú
 🏛️ Si la sala no tuviera disponibilidad, se le da en otra agencia de igual o mayor categoría sin costo.
 
 *¿CUÁNDO PUEDE USARLO?*
-Su contrato se activa a partir del *día 15 de la firma*. Un servicio individual se usa con el *100% pagado*: queda listo al cubrir su última mensualidad. Si se necesitara antes, solo se cubre en ese momento el saldo pendiente y el servicio se presta con todo lo que incluye, al precio que usted ya congeló.
+Su contrato se activa a partir del *día 15 de la firma*. Un servicio individual se usa con el *100% pagado*: queda listo al cubrir su *mensualidad 35*. Si se necesitara antes, solo se cubre en ese momento el saldo pendiente y el servicio se presta con todo lo que incluye, al precio que usted ya congeló.
 
-🛡️ *Protección de la titular:* a partir de su *pago 3* (enganche + 2 mensualidades) ya cubre más del 25% del contrato. Si usted llegara a fallecer antes de terminar de pagar, Gayosso condona el saldo de su servicio. Aplica pasados 90 días de la firma, estando al corriente y si al firmar tenía entre 18 y 60 años.
+🛡️ *Protección de la titular:* a partir de su *enganche + 5 mensualidades* ya cubre más del 25% del contrato. Si usted llegara a fallecer antes de terminar de pagar, Gayosso condona el saldo de su servicio. Aplica pasados 90 días de la firma, estando al corriente y si al firmar tenía entre 18 y 60 años.
 
 ⏩ Puede adelantar mensualidades cuando quiera, sin penalización: así lo deja listo antes.
 ```
