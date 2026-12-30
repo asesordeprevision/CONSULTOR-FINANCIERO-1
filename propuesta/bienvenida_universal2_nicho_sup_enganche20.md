@@ -2,9 +2,9 @@
 
 Paquete integral 827292 ×2 + 827302 (MIN1/FCN1). Lista $156,600.02 (36 × $4,353.48).
 Condición D020 (enganche 20% + 35) SIN captura de este paquete: la bienvenida no lleva montos.
-Referencia DERIVADA (lista × 0.70 × 0.85, mismo patrón del paquete con nicho inferior): precio ≈ $93,177.01, enganche ≈ $18,635.40 + 35 × ≈ $2,124. Confirmar con el contrato.
+El derivado (lista × 0.70 × 0.85) coincidió al centavo con el contrato: patrón validado también en D020 de 2 Universal + nicho sup.
 Uso paquete integral 50/75/100 con enganche 20%: pago 14 / 25 / 35. Quita del titular: pago 3 + 90 días (18–60 al firmar).
-Certificado vacacional con enganche: sin confirmar (no se menciona). Sin datos del cliente.
+CIFRAS CONFIRMADAS (contrato del 29-dic): enganche 20% $18,635.40 (pagado con TDC) + 35 × $2,124.44 domiciliadas a TDC (saldo domiciliado $74,541.61); precio $93,177.01. Certificado vacacional SÍ incluido (confirmado por el usuario). Sin datos del cliente.
 
 ## Mensaje 1 · Bienvenida y qué contrató
 
@@ -36,9 +36,11 @@ Capillas Marianas Nogalar · Mausoleo piso 5, nivel superior
 *SU PLAN DE PAGOS*
 ━━━━━━━━━━━━━━━
 Precio de lista: ~$156,600.02~
-*Su plan: enganche del 20% + 35 mensualidades fijas*
+*Su plan: enganche del 20% de $18,635.40 + 35 mensualidades fijas de $2,124.44* con tarjeta de crédito
+✅ *$2,229.04 menos cada mes* que la mensualidad de lista (~$4,353.48~)
 🎁 El nicho le salió de regalo: paga menos de lo que cuestan solo los 2 servicios a precio de lista
 🔒 *Precio congelado* durante todo el plazo y *sin intereses* pagando a tiempo
+✈️ *Certificado Vacacional Royal Holiday de obsequio:* 4 días / 3 noches todo incluido para 2 adultos y 2 menores (tarifa regular $24,995; cuota de reservación desde $3,999). Es para el titular del contrato y sujeto a disponibilidad; le comparto los pasos para registrarlo.
 ```
 
 ## Mensaje 2 · Garantías y cuándo se usa
