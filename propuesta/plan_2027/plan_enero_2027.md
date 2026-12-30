@@ -18,7 +18,7 @@ Origen: propuesta de otra sesión de terminal, revisada contra CLAUDE.md. Nada s
 
 ## Primera quincena (2 al 15 de enero)
 - Misma campaña FRÍA 120257101274550768 y mismo conjunto 120257101281740768: nueva fecha de fin (15-ene 23:59 Monterrey, luego se decide), 1–2 anuncios nuevos, pausar A2/B2. Un solo reinicio de aprendizaje.
-- Publicar viernes 2-ene (el 1 es feriado).
+- Publicar sábado 2-ene (el 1 es feriado). Decisión del usuario: nada en Meta hasta tener capturas del Cotizador de enero.
 - Presupuesto: 2–6 ene $215/día (baja leve desde $258, temporada fría); 7-ene $258 si costo < $15; 9-ene $309 si sigue < $12; techo $370. Total estimado 2–15 ene ≈ $3,600–4,000.
 - Creativo: base de los ganadores (foto real de Nogalar, CTA WhatsApp, "le agendo su visita"). Ángulos: "Empiece 2027 con su familia protegida"; novedad de Nogalar (abierta o por abrir, según la fecha real que confirme el usuario; nunca "a días de abrir" sin fecha); cuesta de enero → mensualidad baja, pagos fijos, precio congelado, contado diferido 55 días. Sin "precios 2026".
 - Respuesta a leads: bienvenida con menú 1–4 en el número que reciba los anuncios; imágenes formato "150 años" actualizadas con cifras de enero.
