@@ -20,7 +20,7 @@ Precio de lista: ~$257,250.00~
 *Lujo completo:* ataúd y urna de lujo, Sala Premier para 60 personas y *Multiplaza*, válido en la red de 24 agencias Gayosso en México.
 
 🎁 En las dos, 2 servicios a lista cuestan más que los 3 con la oferta.
-✈️ Con tarjeta de crédito, certificado vacacional de obsequio (folios limitados · aplican restricciones).
+✈️ Con tarjeta de crédito, enganche o contado, certificado vacacional de obsequio (folios limitados · aplican restricciones).
 🔒 Precio congelado, sin intereses; al momento se elige inhumación o cremación. En la imagen están todas las formas de pago.
 
 Para separarle su *folio* con las condiciones de enero (válidas hasta el 31), solo necesito su *correo electrónico*. No implica pago ni compromiso.
@@ -51,4 +51,4 @@ Igual que en propuesta/esencial2_nicho_ene2027_textos.md (Mensaje 2), cambiando 
 - "¿Alguien vive fuera?" abre Multiplaza sin venderlo: si contesta que sí, Premier se vende solo.
 - La pregunta de cuántas personas acompañarían (Mensaje 2) vuelve tangible la sala de 60 contra la de 40.
 - Patrimonio para cerrar: los 3 Premier de contado ($137,206.86) cuestan menos que 2 Premier a lista ($171,500).
-- Honestidad: Multiplaza solo aplica en agencias de igual o menor categoría (no en Félix Cuevas ni Lomas Memorial, en CDMX); decirlo solo si preguntan. Certificado: uno por contrato, solo con tarjeta de crédito.
+- Honestidad: Multiplaza solo aplica en agencias de igual o menor categoría (no en Félix Cuevas ni Lomas Memorial, en CDMX); decirlo solo si preguntan. Certificado: uno por contrato, con crédito 36/48, enganche o contado, nunca con débito.

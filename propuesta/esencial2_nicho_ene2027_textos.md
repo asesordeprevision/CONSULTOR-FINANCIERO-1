@@ -11,7 +11,7 @@ Precio de lista: ~$134,649.99~
 💳 Desde *$1,901.69 al mes* con tarjeta de crédito, 48 meses sin enganche (ahorro 32%)
 💵 De contado: *$75,403.99* (ahorro 44%)
 🎁 Los 2 servicios a lista cuestan $100,700: *el nicho le sale de regalo* en cualquier forma de pago.
-✈️ Con tarjeta de crédito, certificado vacacional de obsequio (folios limitados · aplican restricciones).
+✈️ Con tarjeta de crédito, enganche o contado, certificado vacacional de obsequio (folios limitados · aplican restricciones).
 
 En la imagen están las 9 formas de pago. Precio congelado, sin intereses, y al momento se elige inhumación o cremación.
 
@@ -53,7 +53,7 @@ Precio de lista: ~$134,649.99~
 💳 Desde *$1,901.69 al mes* con tarjeta de crédito, 48 meses sin enganche (ahorro 32%)
 💵 De contado: *$75,403.99* (ahorro 44%)
 🎁 Los 2 servicios a lista cuestan $100,700: *el nicho le sale de regalo* en cualquier forma de pago.
-✈️ Con tarjeta de crédito, certificado vacacional de obsequio para ustedes dos (folios limitados · aplican restricciones).
+✈️ Con tarjeta de crédito, enganche o contado, certificado vacacional de obsequio para ustedes dos (folios limitados · aplican restricciones).
 
 Precio congelado y sin intereses. Cada uno elige al momento inhumación o cremación, y los hijos no tienen que decidir ni pagar nada ese día.
 
@@ -74,7 +74,7 @@ Precio de lista: ~$134,649.99~
 💳 Desde *$1,901.69 al mes* con tarjeta de crédito, 48 meses sin enganche (ahorro 32%)
 💵 De contado: *$75,403.99* (ahorro 44%)
 🎁 Los 2 servicios a lista cuestan $100,700: *el nicho le sale de regalo* en cualquier forma de pago.
-✈️ Con tarjeta de crédito, certificado vacacional de obsequio para el titular (folios limitados · aplican restricciones).
+✈️ Con tarjeta de crédito, enganche o contado, certificado vacacional de obsequio para el titular (folios limitados · aplican restricciones).
 
 Precio congelado y sin intereses. Al momento se elige inhumación o cremación, y usted no tendría que tomar decisiones ni buscar el dinero en el momento más difícil.
 
