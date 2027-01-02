@@ -7,11 +7,9 @@ Cifras: solo la captura de enero 2 Esencial 827291 + nicho chico sup 827302 (Nog
 WhatsApp Business → Ajustes → Herramientas para la empresa → Mensaje de bienvenida → Activar → pegar el texto → Destinatarios: "Todos" → Guardar.
 WhatsApp lo manda solo al primer mensaje de un contacto nuevo o de quien no escribía desde hace 14 días. Es solo texto; la imagen va después, a mano.
 
-## Mensaje de bienvenida
+## Mensaje de bienvenida (versión final del usuario, 2-ene-2027: sin párrafo de oferta, el cliente nuevo no conoce la anterior)
 ```
-¡Hola, buen día! 🕊️ Le saluda Abraham Cutipa, asesor certificado de Previsión Familiar de *Grupo Gayosso* en Monterrey.
-
-En enero sigue la preventa de *Capillas Marianas Nogalar* (San Nicolás): 2 servicios + *nicho para 2 urnas de regalo*, desde *$1,902 al mes*. También le atiendo en *Capillas Marianas* (San Pedro). ✈️ Con tarjeta de crédito, certificado vacacional de obsequio (folios limitados · aplican restricciones).
+¡Hola, gracias por escribir! 🕊️ Le saluda Abraham Cutipa, asesor certificado de Previsión Familiar de *Grupo Gayosso* en Monterrey.
 
 Para enviarle la opción exacta, una sola pregunta:
 *Cuando llegue ese día, ¿a quién le gustaría dejarle todo resuelto?*
